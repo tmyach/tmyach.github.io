@@ -1094,7 +1094,7 @@ ul.unstyled {
 /* kinda global links */
 
 a:not(.logo):not(.nav-list a):not(:has(img)):not(.power-button):not(.changelog a) {
-  display: inline;
+  display: inline-block;
   position: relative;
   padding: 0.2em 0;
   color: var(--secondary);
