@@ -11,7 +11,6 @@ const videoIds = [
   "yGPwec9z-Yg", //PinkPantheress - Tonight
   "yp1IxcaRlIs", //ADÉLA - MachineGirl
   "5q7byFPTehs", // Lady Gaga - Just Dance
-  "4X99ILim7lY", //Wizkid - Break Me Down
   "p_Yw0q8QVFQ", //Hikaru Utada - Automatic
   "UETz-QsfNl0", //Addison Rae - In The Rain
   "XHflE7pAEc8", // Coldplay - Hymn For The Weekend
@@ -46,7 +45,6 @@ const titles = [
   "PinkPantheress - Tonight",
   "ADÉLA - MachineGirl",
   "Lady Gaga - Just Dance",
-  "Wizkid - Break Me Down",
   "Hikaru Utada - Automatic",
   "Addison Rae - In The Rain",
   "Coldplay - Hymn For The Weekend",
