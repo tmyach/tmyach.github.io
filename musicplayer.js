@@ -7,7 +7,7 @@ let timer;
 
 const videoIds = [
   
-  "VUNU9mep9Lg", // Rihanna - Shut Up and Drive
+  "nt9eiOrDdL0", // Say Now - Met my match
   "yGPwec9z-Yg", //PinkPantheress - Tonight
   "yp1IxcaRlIs", //ADÉLA - MachineGirl
   "5q7byFPTehs", // Lady Gaga - Just Dance
@@ -43,7 +43,7 @@ const videoIds = [
 
 
 const titles = [
-  "Rihanna - Shut Up and Drive",
+  "Say Now - Met my match",
   "PinkPantheress - Tonight",
   "ADÉLA - MachineGirl",
   "Lady Gaga - Just Dance",
