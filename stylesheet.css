@@ -1093,16 +1093,15 @@ ul.unstyled {
 
 /* kinda global links */
 
-a:not(.logo):not(.power-button) {
-  display: inline-block;
+a:not(.logo):not(.power-button):not(.button):not([role="button"]):not(.changelog a) {
+  display: inline;
   position: relative;
-  padding: 0.2em 0;
   color: var(--secondary);
   text-decoration: none;
   overflow: hidden;
 }
 
-a:not(.logo):not(.power-button)::after {
+a:not(.logo):not(.power-button):not(.button):not([role="button"]):not(.changelog a)::after {
   content: "";
   position: absolute;
   left: 0;
@@ -1115,8 +1114,8 @@ a:not(.logo):not(.power-button)::after {
   transition: transform 300ms ease;
 }
 
-a:not(.logo):not(.power-button):hover::after,
-a:not(.logo):not(.power-button):focus::after {
+a:not(.logo):not(.power-button):not(.button):not([role="button"]):not(.changelog a):hover::after,
+a:not(.logo):not(.power-button):not(.button):not([role="button"]):not(.changelog a):focus::after {
   transform: scaleX(1);
 }
 
