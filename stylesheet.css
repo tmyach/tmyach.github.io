@@ -1058,7 +1058,7 @@ ul.unstyled {
 }
 
 .changelog a,
-.under {
+.uline {
   position: relative;
   padding: 0.2em 0;
   text-decoration: none;
@@ -1070,12 +1070,12 @@ ul.unstyled {
   display: block;
 }
 
-.under {
+.uline {
   display: inline-block;
 }
 
 .changelog a::after,
-.under::after {
+.uline::after {
   content: "";
   position: absolute;
   left: 0;
@@ -1090,8 +1090,8 @@ ul.unstyled {
 
 .changelog a:hover::after,
 .changelog a:focus::after,
-.under:hover::after,
-.under:focus::after {
+.uline:hover::after,
+.uline:focus::after {
   transform: scaleX(1);
 }
 
