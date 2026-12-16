@@ -1071,7 +1071,9 @@ ul.unstyled {
 }
 
 .uline {
-  display: inline-block;
+  display: inline;
+  padding: 0;
+  vertical-align: baseline;
 }
 
 .changelog a::after,
