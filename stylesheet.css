@@ -1057,21 +1057,25 @@ ul.unstyled {
   border-radius: 10px;
 }
 
-.content.block.changelog .changelog a {
-  display: inline;
-}
-
-.changelog a {
-  display: block;
+.changelog a,
+.under {
   position: relative;
   padding: 0.2em 0;
-  color: inherit;
   text-decoration: none;
   overflow: hidden;
   color: var(--secondary);
 }
 
-.changelog a::after {
+.changelog a {
+  display: block;
+}
+
+.under {
+  display: inline-block;
+}
+
+.changelog a::after,
+.under::after {
   content: "";
   position: absolute;
   left: 0;
@@ -1085,7 +1089,9 @@ ul.unstyled {
 }
 
 .changelog a:hover::after,
-.changelog a:focus::after {
+.changelog a:focus::after,
+.under:hover::after,
+.under:focus::after {
   transform: scaleX(1);
 }
 
