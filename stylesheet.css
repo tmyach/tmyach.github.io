@@ -1091,34 +1091,6 @@ ul.unstyled {
 
 // end of changelog
 
-/* kinda global links */
-
-a:not(.logo):not(.power-button):not(.button):not([role="button"]):not(.changelog a) {
-  display: inline;
-  position: relative;
-  color: var(--secondary);
-  text-decoration: none;
-  overflow: hidden;
-}
-
-a:not(.logo):not(.power-button):not(.button):not([role="button"]):not(.changelog a)::after {
-  content: "";
-  position: absolute;
-  left: 0;
-  bottom: 0;
-  width: 100%;
-  height: 0.1em;
-  background-color: var(--secondary);
-  transform: scaleX(0);
-  transform-origin: left;
-  transition: transform 300ms ease;
-}
-
-a:not(.logo):not(.power-button):not(.button):not([role="button"]):not(.changelog a):hover::after,
-a:not(.logo):not(.power-button):not(.button):not([role="button"]):not(.changelog a):focus::after {
-  transform: scaleX(1);
-}
-
 // microblog
 
 .mb-bank {
