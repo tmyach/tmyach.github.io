@@ -1059,15 +1059,20 @@ ul.unstyled {
 
 .changelog a,
 .uline {
-  position: relative;
-  padding: 0.2em 0;
   text-decoration: none;
-  overflow: hidden;
   color: var(--secondary);
+  background-image: linear-gradient(var(--secondary), var(--secondary));
+  background-repeat: no-repeat;
+  background-position: left bottom;
+  background-size: 0 0.1em;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+  transition: background-size 300ms ease;
 }
 
 .changelog a {
   display: inline;
+  padding: 0.2em 0;
 }
 
 .uline {
@@ -1076,25 +1081,11 @@ ul.unstyled {
   vertical-align: baseline;
 }
 
-.changelog a::after,
-.uline::after {
-  content: "";
-  position: absolute;
-  left: 0;
-  bottom: 0;
-  width: 100%;
-  height: 0.1em;
-  background-color: var(--secondary);
-  transform: scaleX(0);
-  transform-origin: left;
-  transition: transform 300ms ease;
-}
-
-.changelog a:hover::after,
-.changelog a:focus::after,
-.uline:hover::after,
-.uline:focus::after {
-  transform: scaleX(1);
+.changelog a:hover,
+.changelog a:focus,
+.uline:hover,
+.uline:focus {
+  background-size: 100% 0.1em;
 }
 
 // end of changelog
