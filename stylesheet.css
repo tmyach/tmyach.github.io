@@ -1067,7 +1067,7 @@ ul.unstyled {
 }
 
 .changelog a {
-  display: block;
+  display: inline;
 }
 
 .uline {
