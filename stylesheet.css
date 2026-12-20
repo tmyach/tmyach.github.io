@@ -1706,6 +1706,7 @@ hr {
 #year {
   color: var(--secondary);
   font-family: "mademoiselle", cursive;
+  font-size: calc(1em + 5px);
 }
 
 .collection-toggle {
