@@ -1703,6 +1703,11 @@ hr {
   opacity: 0.7;
 }
 
+#year {
+  color: var(--secondary);
+  font-family: "mademoiselle", cursive;
+}
+
 .collection-toggle {
   display: inline-flex;
   align-items: center;
